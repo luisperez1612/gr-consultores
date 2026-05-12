@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="GR Consultores Empresariales - Asesoría contable, laboral, tributaria y legal para empresas en Perú. SUNAT, SUNAFIL y MINTRA.">
+    <title>GR Consultores Empresariales | Asesoría Contable, Tributaria y Legal en Perú</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <header class="header" id="header">
+        <nav class="navbar">
+            <a href="#inicio" class="logo">
+                <span class="logo-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/><path d="M9 9v.01"/><path d="M9 12v.01"/><path d="M9 15v.01"/><path d="M9 18v.01"/></svg>
+                </span>
+                <span class="logo-text">GR <strong>Consultores Empresariales</strong></span>
+            </a>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                <li><a href="#servicios" class="nav-link">Servicios</a></li>
+                <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
+                <li><a href="#testimonios" class="nav-link">Testimonios</a></li>
+                <li><a href="#faq" class="nav-link">Preguntas</a></li>
+                <li><a href="#contacto" class="nav-link nav-cta">Contacto</a></li>
+            </ul>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Menú">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" x2="21" y1="6" y2="6"/><line x1="3" x2="21" y1="12" y2="12"/><line x1="3" x2="21" y1="18" y2="18"/></svg>
+            </button>
+        </nav>
+    </header>
+
+
+    <section class="hero" id="inicio">
+        <div class="hero-slides" id="hero-slides">
+            <div class="hero-slide activo" data-slide="0" style="background-image: linear-gradient(135deg, rgba(15,42,74,0.55), rgba(15,42,74,0.7)), url('https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1920&q=80');">
+                <div class="hero-overlay">
+                    <div class="hero-card">
+                        <div class="hero-card-main">
+                            <span class="hero-card-label">Servicios Contables</span>
+                            <h1 class="hero-card-title">CONTABILIDAD<br><span>EMPRESARIAL</span></h1>
+                            <p class="hero-card-subtitle">Estados Financieros · PLE · Libros Electrónicos · Conciliaciones</p>
+                        </div>
+                        <div class="hero-card-side">
+                            <span class="hero-card-badge">Atendemos hoy</span>
+                            <p>Para empresas de todo tamaño en Perú</p>
+                        </div>
+                    </div>
+                    <a class="hero-btn btn-glow" href="#servicios">Conoce más</a>
+                </div>
+            </div>
+
+            <div class="hero-slide" data-slide="1" style="background-image: linear-gradient(135deg, rgba(15,42,74,0.55), rgba(15,42,74,0.7)), url('https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1920&q=80');">
+                <div class="hero-overlay">
+                    <div class="hero-card">
+                        <div class="hero-card-main">
+                            <span class="hero-card-label">Asesoría Laboral</span>
+                            <h1 class="hero-card-title">PLANILLAS<br><span>& SUNAFIL</span></h1>
+                            <p class="hero-card-subtitle">PLAME · CTS · Gratificaciones · T-Registro · Liquidaciones</p>
+                        </div>
+                        <div class="hero-card-side">
+                            <span class="hero-card-badge">Cumplimiento</span>
+                            <p>Defensa ante inspecciones SUNAFIL</p>
+                        </div>
+                    </div>
+                    <a class="hero-btn btn-glow" href="#servicios">Conoce más</a>
+                </div>
+            </div>
+
+            <div class="hero-slide" data-slide="2" style="background-image: linear-gradient(135deg, rgba(15,42,74,0.55), rgba(15,42,74,0.7)), url('https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1920&q=80');">
+                <div class="hero-overlay">
+                    <div class="hero-card">
+                        <div class="hero-card-main">
+                            <span class="hero-card-label">Asesoría Tributaria</span>
+                            <h1 class="hero-card-title">SUNAT<br><span>& IMPUESTOS</span></h1>
+                            <p class="hero-card-subtitle">PDT 621 · IGV · Renta Anual · Devoluciones · Fiscalizaciones</p>
+                        </div>
+                        <div class="hero-card-side">
+                            <span class="hero-card-badge">Planeamiento</span>
+                            <p>Optimización legal de carga tributaria</p>
+                        </div>
+                    </div>
+                    <a class="hero-btn btn-glow" href="#servicios">Conoce más</a>
+                </div>
+            </div>
+
+            <div class="hero-slide" data-slide="3" style="background-image: linear-gradient(135deg, rgba(15,42,74,0.55), rgba(15,42,74,0.7)), url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1920&q=80');">
+                <div class="hero-overlay">
+                    <div class="hero-card">
+                        <div class="hero-card-main">
+                            <span class="hero-card-label">Asesoría Legal</span>
+                            <h1 class="hero-card-title">CONSTITUCIÓN<br><span>EMPRESARIAL</span></h1>
+                            <p class="hero-card-subtitle">EIRL · SAC · SRL · SUNARP · Minutas · Vigencia de poder</p>
+                        </div>
+                        <div class="hero-card-side">
+                            <span class="hero-card-badge">Formaliza</span>
+                            <p>Tu empresa en 7 a 15 días hábiles</p>
+                        </div>
+                    </div>
+                    <a class="hero-btn btn-glow" href="#servicios">Conoce más</a>
+                </div>
+            </div>
+        </div>
+
+        <button class="hero-arrow hero-prev" id="hero-prev" aria-label="Anterior">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+        </button>
+        <button class="hero-arrow hero-next" id="hero-next" aria-label="Siguiente">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+        </button>
+
+        <div class="hero-dots" id="hero-dots">
+            <button class="hero-dot activo" data-slide="0" aria-label="Slide 1"></button>
+            <button class="hero-dot" data-slide="1" aria-label="Slide 2"></button>
+            <button class="hero-dot" data-slide="2" aria-label="Slide 3"></button>
+            <button class="hero-dot" data-slide="3" aria-label="Slide 4"></button>
+        </div>
+
+        <div class="hero-stats-bar">
+            <div class="stat" data-target="500">
+                <h3 class="counter">0</h3>
+                <p>Empresas Asesoradas</p>
+            </div>
+            <div class="stat" data-target="15">
+                <h3 class="counter">0</h3>
+                <p>Años de Experiencia</p>
+            </div>
+            <div class="stat" data-target="98">
+                <h3 class="counter">0</h3>
+                <p>% Satisfacción</p>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="servicios" id="servicios">
+        <div class="container">
+            <span class="section-tag" data-aos="fade-right">Nuestros servicios</span>
+            <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">Soluciones integrales para tu empresa</h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="200">Selecciona un servicio para conocer el alcance profesional</p>
+
+            <div class="botones-servicios" data-aos="fade-up" data-aos-delay="300">
+                <button class="btn-servicio activo" data-servicio="contable">
+                    <span class="icono">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect width="16" height="20" x="4" y="2" rx="2"/><line x1="8" x2="16" y1="6" y2="6"/><line x1="16" x2="16" y1="14" y2="18"/><path d="M16 10h.01"/><path d="M12 10h.01"/><path d="M8 10h.01"/><path d="M12 14h.01"/><path d="M8 14h.01"/><path d="M12 18h.01"/><path d="M8 18h.01"/></svg>
+                    </span>
+                    <span>Contabilidad</span>
+                </button>
+                <button class="btn-servicio" data-servicio="laboral">
+                    <span class="icono">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                    </span>
+                    <span>Asesoría Laboral</span>
+                </button>
+                <button class="btn-servicio" data-servicio="tributaria">
+                    <span class="icono">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 17.5v-11"/></svg>
+                    </span>
+                    <span>Tributaria</span>
+                </button>
+                <button class="btn-servicio" data-servicio="legal">
+                    <span class="icono">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg>
+                    </span>
+                    <span>Legal</span>
+                </button>
+            </div>
+
+            <div class="info-servicio" id="info-servicio" data-aos="fade-up" data-aos-delay="400"></div>
+        </div>
+    </section>
+
+
+    <section class="nosotros" id="nosotros">
+        <div class="container">
+            <span class="section-tag" data-aos="fade-up">Por qué elegirnos</span>
+            <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">Compromiso, experiencia y resultados</h2>
+            <div class="cards-grid">
+                <div class="card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+                    </div>
+                    <h3>Experiencia Comprobada</h3>
+                    <p>Más de 15 años brindando asesoría a empresas peruanas de todos los sectores y tamaños.</p>
+                </div>
+                <div class="card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                    </div>
+                    <h3>Respuesta Rápida</h3>
+                    <p>Atención inmediata ante notificaciones de SUNAT, SUNAFIL o requerimientos legales urgentes.</p>
+                </div>
+                <div class="card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>
+                    </div>
+                    <h3>Confidencialidad Total</h3>
+                    <p>Manejamos toda la información de tu empresa con la máxima reserva y profesionalismo.</p>
+                </div>
+                <div class="card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg>
+                    </div>
+                    <h3>Asesoría Personalizada</h3>
+                    <p>Cada empresa es única. Diseñamos soluciones a la medida de tus necesidades y objetivos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="equipo">
+        <div class="container">
+            <div class="equipo-grid">
+                <div class="equipo-imagen" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="equipo-avatar">
+                        <span>KG</span>
+                    </div>
+                    <div class="equipo-badge">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>
+                        <span>Profesional Acreditada</span>
+                    </div>
+                </div>
+                <div class="equipo-info" data-aos="fade-left" data-aos-delay="200">
+                    <span class="section-tag">Conoce a quien te asesora</span>
+                    <h2>K. Gonzales</h2>
+                    <p class="equipo-rol">Contadora Pública Colegiada · Consultora Empresarial</p>
+                    <p class="equipo-desc">Más de 15 años acompañando a empresarios peruanos en la formalización, contabilidad, tributación y asesoría legal de sus negocios. Cada cliente recibe atención directa y personalizada, sin intermediarios.</p>
+                    <div class="equipo-credenciales">
+                        <div class="credencial">
+                            <strong>200+</strong>
+                            <span>Empresas asesoradas</span>
+                        </div>
+                        <div class="credencial">
+                            <strong>15+</strong>
+                            <span>Años de experiencia</span>
+                        </div>
+                        <div class="credencial">
+                            <strong>CPC</strong>
+                            <span>Colegiada vigente</span>
+                        </div>
+                    </div>
+                    <a class="btn btn-primary btn-glow" href="#contacto">Agenda una consulta</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="testimonios" id="testimonios">
+        <div class="container">
+            <span class="section-tag" data-aos="fade-up">Testimonios</span>
+            <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">Lo que dicen nuestros clientes</h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="200">Empresarios que confiaron en GR Consultores</p>
+
+            <div class="testimonios-slider" id="testimonios-slider" data-aos="zoom-in" data-aos-delay="300">
+                <div class="testimonio-card activo" data-slide="0">
+                    <div class="testimonio-stars">★★★★★</div>
+                    <p class="testimonio-texto">"GR Consultores nos ayudó a regularizar la contabilidad de tres años y nos defendió en una fiscalización SUNAT. Trabajo impecable y respuesta inmediata."</p>
+                    <div class="testimonio-autor">
+                        <div class="testimonio-avatar" style="background: linear-gradient(135deg, #1e40af, #3b82f6);">JR</div>
+                        <div>
+                            <h4>Juan Ramos</h4>
+                            <span>Gerente · Comercial JR SAC</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonio-card" data-slide="1">
+                    <div class="testimonio-stars">★★★★★</div>
+                    <p class="testimonio-texto">"Formalizamos nuestra empresa con ellos en menos de dos semanas. Nos guiaron paso a paso con el RUC, SUNARP y todos los trámites. Recomendados al 100%."</p>
+                    <div class="testimonio-autor">
+                        <div class="testimonio-avatar" style="background: linear-gradient(135deg, #92400e, #d97706);">ML</div>
+                        <div>
+                            <h4>María López</h4>
+                            <span>Fundadora · Servicios ML EIRL</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonio-card" data-slide="2">
+                    <div class="testimonio-stars">★★★★★</div>
+                    <p class="testimonio-texto">"Llevamos tres años con GR Consultores manejando nuestra planilla. Cero observaciones de SUNAFIL y todo entregado a tiempo cada mes."</p>
+                    <div class="testimonio-autor">
+                        <div class="testimonio-avatar" style="background: linear-gradient(135deg, #065f46, #10b981);">CP</div>
+                        <div>
+                            <h4>Carlos Pérez</h4>
+                            <span>Administrador · Constructora CP SRL</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonio-card" data-slide="3">
+                    <div class="testimonio-stars">★★★★★</div>
+                    <p class="testimonio-texto">"La asesoría tributaria nos permitió recuperar saldo a favor que dábamos por perdido. Personal serio, ordenado y muy claro al explicar cada paso."</p>
+                    <div class="testimonio-autor">
+                        <div class="testimonio-avatar" style="background: linear-gradient(135deg, #9d174d, #db2777);">AS</div>
+                        <div>
+                            <h4>Ana Salas</h4>
+                            <span>CEO · Importadora AS SAC</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonios-controles">
+                <button class="testimonio-flecha" id="testimonio-prev" aria-label="Anterior">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+                </button>
+                <div class="testimonios-dots" id="testimonios-dots">
+                    <button class="testimonio-dot activo" data-slide="0"></button>
+                    <button class="testimonio-dot" data-slide="1"></button>
+                    <button class="testimonio-dot" data-slide="2"></button>
+                    <button class="testimonio-dot" data-slide="3"></button>
+                </div>
+                <button class="testimonio-flecha" id="testimonio-next" aria-label="Siguiente">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="faq" id="faq">
+        <div class="container">
+            <span class="section-tag" data-aos="fade-up">Preguntas frecuentes</span>
+            <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">Resolvemos tus dudas</h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="200">Filtra por categoría las consultas más comunes</p>
+
+            <div class="faq-categorias" data-aos="fade-up" data-aos-delay="300">
+                <button class="faq-cat-btn activo" data-categoria="todas">Todas</button>
+                <button class="faq-cat-btn" data-categoria="contable">Contable</button>
+                <button class="faq-cat-btn" data-categoria="laboral">Laboral</button>
+                <button class="faq-cat-btn" data-categoria="tributaria">Tributaria</button>
+                <button class="faq-cat-btn" data-categoria="legal">Legal</button>
+            </div>
+
+            <div class="faq-lista" id="faq-lista" data-aos="fade-up" data-aos-delay="400"></div>
+
+            <div class="faq-cta" data-aos="zoom-in" data-aos-delay="200">
+                <p>¿No encontraste tu pregunta? Escríbenos directamente.</p>
+                <a class="btn btn-whatsapp-hero" href="https://wa.me/51940216471?text=Hola%2C%20tengo%20una%20consulta%20para%20GR%20Consultores." target="_blank" rel="noopener">
+                    <span class="wa-icon" aria-hidden="true">
+                        <svg viewBox="0 0 32 32" width="20" height="20" fill="currentColor"><path d="M19.11 17.21c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.34.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.05-.17-.3-.02-.46.13-.61.13-.13.3-.34.45-.51.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.21-.24-.58-.49-.5-.67-.51-.17-.01-.37-.01-.57-.01-.2 0-.52.07-.79.37-.27.3-1.04 1.01-1.04 2.47s1.06 2.86 1.21 3.06c.15.2 2.09 3.19 5.07 4.47.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.08 1.76-.72 2-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35zM16.05 26.5h-.01c-1.83 0-3.62-.49-5.19-1.42l-.37-.22-3.86 1.01 1.03-3.76-.24-.39a10.46 10.46 0 01-1.61-5.59c0-5.78 4.71-10.48 10.49-10.48 2.8 0 5.43 1.09 7.41 3.07a10.4 10.4 0 013.07 7.42c0 5.78-4.71 10.36-10.72 10.36zm8.88-19.24A12.43 12.43 0 0016.05 3.5C9.11 3.5 3.47 9.13 3.47 16.06c0 2.22.58 4.38 1.68 6.29L3.36 28.5l6.31-1.65a12.55 12.55 0 006.37 1.72h.01c6.93 0 12.57-5.63 12.58-12.56 0-3.36-1.31-6.51-3.69-8.89z"/></svg>
+                    </span>
+                    Consultar por WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="contacto" id="contacto">
+        <div class="container">
+            <span class="section-tag" data-aos="fade-up">Contáctanos</span>
+            <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">Hablemos sobre tu empresa</h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="200">Estamos listos para atender tu consulta empresarial</p>
+            <div class="contacto-grid">
+                <div class="info-contacto" data-aos="fade-right" data-aos-delay="200">
+                    <h3>Información de Contacto</h3>
+                    <ul class="contacto-lista">
+                        <li>
+                            <span class="contacto-icono">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                            </span>
+                            <div>
+                                <span class="contacto-label">Dirección</span>
+                                <span class="contacto-valor">Lima, Perú</span>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="contacto-icono">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            </span>
+                            <div>
+                                <span class="contacto-label">Teléfono / WhatsApp</span>
+                                <a class="contacto-valor" href="https://wa.me/51940216471" target="_blank" rel="noopener">+51 940 216 471</a>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="contacto-icono">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                            </span>
+                            <div>
+                                <span class="contacto-label">Correo electrónico</span>
+                                <a class="contacto-valor" href="mailto:kgonzalesgr@gmail.com">kgonzalesgr@gmail.com</a>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="contacto-icono">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                            </span>
+                            <div>
+                                <span class="contacto-label">Horario de atención</span>
+                                <span class="contacto-valor">Lun - Vie: 9:00 a.m. - 6:00 p.m.</span>
+                            </div>
+                        </li>
+                    </ul>
+
+                    <div class="redes">
+                        <a class="btn-red whatsapp" href="https://wa.me/51940216471?text=Hola%2C%20me%20gustar%C3%ADa%20recibir%20asesor%C3%ADa%20de%20GR%20Consultores." target="_blank" rel="noopener">WhatsApp</a>
+                        <a class="btn-red email" href="mailto:kgonzalesgr@gmail.com">Enviar correo</a>
+                    </div>
+                </div>
+
+                <form class="form-contacto" id="form-contacto" onsubmit="enviarFormulario(event)" data-aos="fade-left" data-aos-delay="200" novalidate>
+                    <h3>Envíanos un mensaje</h3>
+                    <div class="form-group form-floating">
+                        <input type="text" id="nombre" placeholder=" " required minlength="3" data-validate="nombre">
+                        <label for="nombre">Nombre completo</label>
+                        <span class="form-error" data-error-for="nombre"></span>
+                    </div>
+                    <div class="form-group form-floating">
+                        <input type="email" id="email" placeholder=" " required data-validate="email">
+                        <label for="email">Correo electrónico</label>
+                        <span class="form-error" data-error-for="email"></span>
+                    </div>
+                    <div class="form-group form-floating">
+                        <input type="tel" id="telefono" placeholder=" " required pattern="[0-9+\s\-()]{6,}" data-validate="telefono">
+                        <label for="telefono">Teléfono / Celular</label>
+                        <span class="form-error" data-error-for="telefono"></span>
+                    </div>
+                    <div class="form-group form-floating">
+                        <select id="servicio-interes" required data-validate="select">
+                            <option value="">Selecciona un servicio</option>
+                            <option value="Contabilidad">Contabilidad</option>
+                            <option value="Asesoría Laboral">Asesoría Laboral</option>
+                            <option value="Asesoría Tributaria">Asesoría Tributaria</option>
+                            <option value="Asesoría Legal">Asesoría Legal</option>
+                        </select>
+                        <label for="servicio-interes">Servicio de interés</label>
+                        <span class="form-error" data-error-for="servicio-interes"></span>
+                    </div>
+                    <div class="form-group form-floating">
+                        <textarea id="mensaje" rows="4" placeholder=" " required minlength="10" data-validate="mensaje"></textarea>
+                        <label for="mensaje">Cuéntanos sobre tu empresa...</label>
+                        <span class="form-error" data-error-for="mensaje"></span>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-glow">
+                        <span>Enviar Mensaje</span>
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" x2="11" y1="2" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h4>GR Consultores Empresariales</h4>
+                <p>Asesoría profesional para empresas peruanas con soluciones contables, laborales, tributarias y legales.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Contacto directo</h4>
+                <p>WhatsApp: <a href="https://wa.me/51940216471" target="_blank" rel="noopener">+51 940 216 471</a></p>
+                <p>Email: <a href="mailto:kgonzalesgr@gmail.com">kgonzalesgr@gmail.com</a></p>
+            </div>
+            <div class="footer-col">
+                <h4>Horario</h4>
+                <p>Lunes a Viernes</p>
+                <p>9:00 a.m. - 6:00 p.m.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 GR Consultores Empresariales · Todos los derechos reservados</p>
+        </div>
+    </footer>
+
+
+    <a class="btn-whatsapp-float" id="btn-whatsapp-float" href="https://wa.me/51940216471?text=Hola%2C%20me%20gustar%C3%ADa%20recibir%20asesor%C3%ADa%20de%20GR%20Consultores." target="_blank" rel="noopener" aria-label="Contactar por WhatsApp" onclick="abrirWhatsApp(event)">
+        <svg viewBox="0 0 32 32" width="32" height="32" fill="currentColor" aria-hidden="true"><path d="M19.11 17.21c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.34.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.05-.17-.3-.02-.46.13-.61.13-.13.3-.34.45-.51.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.21-.24-.58-.49-.5-.67-.51-.17-.01-.37-.01-.57-.01-.2 0-.52.07-.79.37-.27.3-1.04 1.01-1.04 2.47s1.06 2.86 1.21 3.06c.15.2 2.09 3.19 5.07 4.47.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.08 1.76-.72 2-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35zM16.05 26.5h-.01c-1.83 0-3.62-.49-5.19-1.42l-.37-.22-3.86 1.01 1.03-3.76-.24-.39a10.46 10.46 0 01-1.61-5.59c0-5.78 4.71-10.48 10.49-10.48 2.8 0 5.43 1.09 7.41 3.07a10.4 10.4 0 013.07 7.42c0 5.78-4.71 10.36-10.72 10.36zm8.88-19.24A12.43 12.43 0 0016.05 3.5C9.11 3.5 3.47 9.13 3.47 16.06c0 2.22.58 4.38 1.68 6.29L3.36 28.5l6.31-1.65a12.55 12.55 0 006.37 1.72h.01c6.93 0 12.57-5.63 12.58-12.56 0-3.36-1.31-6.51-3.69-8.89z"/></svg>
+        <span class="wa-tooltip">Cotiza por WhatsApp</span>
+    </a>
+
+    <button class="btn-flotante" id="btn-arriba" onclick="scrollToTop()" aria-label="Ir arriba">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+    </button>
+
+
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <span class="modal-close" id="modal-close">&times;</span>
+            <h2 id="modal-titulo"></h2>
+            <p id="modal-mensaje"></p>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
